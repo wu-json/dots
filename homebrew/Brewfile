@@ -49,6 +49,7 @@ if OS.mac?
   cask "orbstack"
   cask "tamnd/tap/kage"
   cask "tinycast"
+  cask "vercel"
   cask "vlc"
   cask "wezterm@nightly"
 end
