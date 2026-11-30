@@ -42,6 +42,7 @@ brew "zoxide"
 if OS.mac?
   tap "abue-ammar/tinycast"
 
+  cask "antigravity-cli"
   cask "audacity"
   cask "claude-code@latest"
   cask "codex"
