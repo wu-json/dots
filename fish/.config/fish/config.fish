@@ -15,6 +15,8 @@ alias cl="env TZ=America/Los_Angeles claude --dangerously-skip-permissions"
 
 alias cx="codex --yolo"
 
+alias ag="agy"
+
 function cftunnel --description 'Start a Cloudflare quick tunnel to a local port, then show and copy its URL'
     set -l port $argv[1]
     if test -z "$port"
