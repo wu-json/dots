@@ -4,7 +4,7 @@
   "theme": "mono",
   "quietStartup": true,
   "collapseChangelog": true,
-  "lastChangelogVersion": "1.1.0",
+  "lastChangelogVersion": "1.8.0",
   "defaultThinkingLevel": "high",
   "enabledModels": [
     "ollama/*",
