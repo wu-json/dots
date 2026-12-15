@@ -68,9 +68,6 @@ require_tool() {
 bootstrap_brew() {
   section 'Packages'
   ensure_brew
-  if [[ "$(uname -s)" == Darwin ]]; then
-    run 'Trust Tinycast cask' brew trust --cask abue-ammar/tinycast/tinycast
-  fi
   # Homebrew refuses to load formulae from untrusted third-party taps.
   local formula tapped=()
   while IFS= read -r formula; do

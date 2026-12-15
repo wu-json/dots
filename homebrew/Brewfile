@@ -40,8 +40,6 @@ brew "yt-dlp"
 brew "zoxide"
 
 if OS.mac?
-  tap "abue-ammar/tinycast"
-
   brew "cameroncooke/axe/axe"
 
   cask "antigravity-cli"
