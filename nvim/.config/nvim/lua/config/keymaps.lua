@@ -38,3 +38,6 @@ map("n", "<leader>yp", "<cmd>let @+ = expand('%:p')<cr>", { desc = "Copy absolut
 map("n", "<leader>p", function()
   require("config.prose").toggle()
 end, { desc = "Toggle Prose Mode" })
+
+map("n", "<leader>j", "<C-d>zz", { desc = "Scroll half page down" })
+map("n", "<leader>k", "<C-u>zz", { desc = "Scroll half page up" })
